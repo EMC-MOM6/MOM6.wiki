@@ -10,3 +10,9 @@ Note this is a fork from GFDL (https://github.com/NOAA-GFDL/MOM6/wiki) and the i
 from the EMC-DEV branch. This commit corresponds to Jiande EMC-MOM6 branch 
 version hash #0062cd8, original GFDL hash #b85463d0d398a6699c025eca2219ab58db37be38
 from Mon Oct 23, 2017 with message: Merge branch 'NCAR-dev/ncar' into dev/master
+
+**EMC_MOM6_2018Feb28** 
+
+* This tag corresponds to commit 6f8c6c39024b2fdc7987f05ebf30300d30591e80
+from the EMC-DEV branch. This commit corresponds to GFDL hash cdc833a24a4f8fbc4208a60ded359a87cbb535f7
+from Feb 28, 2018 
