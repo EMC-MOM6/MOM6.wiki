@@ -15,4 +15,4 @@ from Mon Oct 23, 2017 with message: Merge branch 'NCAR-dev/ncar' into dev/master
 
 * This tag corresponds to commit 6f8c6c39024b2fdc7987f05ebf30300d30591e80
 from the EMC-DEV branch. This commit corresponds to GFDL hash cdc833a24a4f8fbc4208a60ded359a87cbb535f7
-from Feb 28, 2018 
+from March 1, 2018 
