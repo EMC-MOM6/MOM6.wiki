@@ -7,8 +7,6 @@ Note this is a fork from GFDL (https://github.com/NOAA-GFDL/MOM6/wiki) and the i
 
 * This commit corresponds to GFDL dev/master from July 05, 2018 
 
-
-# Tags:
 **EMC_MOM6_2018Apr24** 
 
 * This tag corresponds to commit 0935c89aacb327f72ea838eac744ac98feebb9db
