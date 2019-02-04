@@ -5,7 +5,7 @@ Note this is a fork from GFDL (https://github.com/NOAA-GFDL/MOM6/wiki) and the i
 # Tags:
 **EMC_MOM6_2019Feb03**
 
-This tag corresponds to GFDL dev/master from Oct 10, 2019
+* This tag corresponds to GFDL dev/master from Oct 10, 2019
 
 **EMC_MOM6_2018Jul05** 
 
