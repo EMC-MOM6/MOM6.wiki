@@ -3,9 +3,13 @@ Welcome to the EMC-MOM6 wiki!
 Note this is a fork from GFDL (https://github.com/NOAA-GFDL/MOM6/wiki) and the information here is notes for EMC. 
 
 # Tags:
+**EMC_MOM6_2019Feb28**
+
+* This tag corresponds to GFDL dev/master from Feb 06, 2019
+
 **EMC_MOM6_2019Feb03**
 
-* This tag corresponds to GFDL dev/master from Oct 10, 2019
+* This tag corresponds to GFDL dev/master from Oct 15, 2018
 
 **EMC_MOM6_2018Jul05** 
 
