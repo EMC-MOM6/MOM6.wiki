@@ -3,6 +3,10 @@ Welcome to the EMC-MOM6 wiki!
 Note this is a fork from GFDL (https://github.com/NOAA-GFDL/MOM6/wiki) and the information here is notes for EMC. 
 
 # Tags:
+**UFS-20190306** 
+
+* This tag corresponds to the first version of the unified cap!  It corresponds to GFDL dev/master from Feb 05, 2019. 
+
 **EMC_MOM6_2019Feb28**
 
 * This tag corresponds to GFDL dev/master from Feb 06, 2019
